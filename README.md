@@ -1,6 +1,8 @@
 # Connectly — Social Media Platform
 
-**Connectly** is a full-stack social media platform for sharing posts, connecting with people, and chatting with friends. This repository contains the Next.js frontend; the Express.js API is maintained in the separate `Connectly_Backend` repository. Both use MongoDB, HttpOnly JWT cookie authentication, and optional ImgBB image hosting.
+**Connectly** is a full-stack social media platform for sharing posts, connecting with people, and chatting with friends. This repository contains the Next.js frontend; the Express.js API is maintained in the separate backend repository. Both use MongoDB, HttpOnly JWT cookie authentication, and optional ImgBB image hosting.
+
+> **Repositories:** [Connectly Frontend](https://github.com/mohiuddinshanto/CodeAlpha_Connectly) · [Connectly Backend API](https://github.com/mohiuddinshanto/CodeAlpha_Connectly_Backend)
 
 ---
 
@@ -20,7 +22,7 @@
 ## Tech Stack
 
 - **Frontend (`frontend/`)**: Next.js 15 (App Router, JavaScript), React 19, Tailwind CSS v4, HeroUI (`@heroui/react`), Zustand (`authStore`, `postStore`, `userStore`), Lucide React, React Hot Toast
-- **Backend (separate `Connectly_Backend` repository)**: Node.js, Express.js, MongoDB Native Driver (`mongodb`), JSON Web Tokens (`jsonwebtoken`), `bcryptjs`, `busboy`, `cors`, `cookie-parser`, `ws`, ImgBB API
+- **Backend ([CodeAlpha_Connectly_Backend](https://github.com/mohiuddinshanto/CodeAlpha_Connectly_Backend))**: Node.js, Express.js, MongoDB Native Driver (`mongodb`), JSON Web Tokens (`jsonwebtoken`), `bcryptjs`, `busboy`, `cors`, `cookie-parser`, `ws`, ImgBB API
 
 ---
 
@@ -70,7 +72,7 @@ Connectly/
 └── README.md
 ```
 
-The backend is not part of this repository. Clone it separately from `https://github.com/mohiuddinshanto/Connectly_Backend` and follow its README.
+The backend is not part of this repository. Clone [CodeAlpha_Connectly_Backend](https://github.com/mohiuddinshanto/CodeAlpha_Connectly_Backend) separately and follow its README.
 
 ## Task 2 requirement checklist
 
@@ -89,20 +91,20 @@ The backend is not part of this repository. Clone it separately from `https://gi
 
 1. **Clone both repositories**:
    ```bash
-   git clone https://github.com/mohiuddinshanto/Connectly.git
-   git clone https://github.com/mohiuddinshanto/Connectly_Backend.git
+   git clone https://github.com/mohiuddinshanto/CodeAlpha_Connectly.git
+   git clone https://github.com/mohiuddinshanto/CodeAlpha_Connectly_Backend.git
    ```
 
 2. **Configure the backend** (in the backend repository):
    ```bash
-   cd Connectly_Backend
+   cd CodeAlpha_Connectly_Backend
    cp .env.example .env
    ```
    Set `MONGODB_URI`, `JWT_SECRET`, and the frontend origin in `CLIENT_URL`. Set `IMGBB_API_KEY` only when image uploads are needed.
 
 3. **Configure and install the frontend** (in the frontend repository):
    ```bash
-   cd ../Connectly
+   cd ../CodeAlpha_Connectly
    npm --prefix frontend install
    cp frontend/.env.example frontend/.env.local
    ```
