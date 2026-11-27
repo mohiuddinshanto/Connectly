@@ -2,8 +2,9 @@
 
 **Connectly** is a full-stack social media platform for sharing posts, connecting with people, and chatting with friends. This repository contains the Next.js frontend; the Express.js API is maintained in the separate backend repository. Both use MongoDB, HttpOnly JWT cookie authentication, and optional ImgBB image hosting.
 
-> **Repositories:** [Connectly Frontend](https://github.com/mohiuddinshanto/CodeAlpha_Connectly) · [Connectly Backend API](https://github.com/mohiuddinshanto/CodeAlpha_Connectly_Backend)
-
+> **Repositories:** [Connectly Frontend](https://github.com/mohiuddinshanto/Connectly) · [Connectly Backend API](https://github.com/mohiuddinshanto/Connectly_Backend)
+---
+ **Live Link:** [Live Demo](https://connectly-teal-chi.vercel.app)
 ---
 
 ## Features
